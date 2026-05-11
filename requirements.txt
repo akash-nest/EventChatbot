@@ -1,0 +1,26 @@
+# Core
+python-dotenv
+streamlit
+pandas
+dateparser
+nltk
+spacy
+beautifulsoup4
+requests
+
+# LangChain / RAG / Vector DB
+langchain-community
+sentence-transformers
+transformers
+faiss-cpu
+
+# Embeddings & helpers
+torch           # required by sentence-transformers / transformers
+scikit-learn
+
+# LLM client
+openai          # for OpenAI-compatible Gemini SDK usage
+
+# Optional / utils
+python-multipart
+tqdm
